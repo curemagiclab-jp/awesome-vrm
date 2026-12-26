@@ -87,6 +87,7 @@ Resources whose site, documentation, or UI is primarily in English.
 
 - [VSeeFace](https://www.vseeface.icu/) — Free face- and hand-tracking puppeteering app for VRM avatars, with VMC protocol support.
 - [Warudo](https://warudo.app/) — 3D VTubing application supporting VRM models, webcam/ARKit tracking, and full-body motion capture.
+- [VMEF AI](https://vmefai.xyz/) — Import a VRM 0.x or 1.0 avatar in the browser and test compatible mouth shapes with spoken AI replies.
 
 ### Shaders
 

@@ -82,6 +82,8 @@ Resources whose site, documentation, or UI is primarily in English.
 
 - [OpenSeeFace](https://github.com/emilianavt/OpenSeeFace) — Real-time face and facial-landmark tracking library on CPU with Unity integration, used to drive VRM avatars.
 - [VMC Protocol](https://protocol.vmc.info/english.html) — OSC-over-UDP protocol for sending motion and expression data between VRM motion-capture applications.
+- [untpose](https://github.com/ART1KZ/untpose) — Fits recorded or described movements to a VRM, GLB, or FBX character, in the browser or on the command line, and exports GLB or VRMA.
+- [untpose .vrma files](https://art1kz.github.io/untpose/vrma/) — 43 free VRM Animation files (idles, emotions, gestures, walks, falls) on a page that plays all of them on a VRM you drop in.
 
 ### VTuber / Application
 
